@@ -1,0 +1,50 @@
+{
+  "id": "atc-toolchest",
+  "title": "Toolchest",
+  "description": "Free mini tools from Arcane Toolchest in one package: Token Hop (tokens hop as they move) and Token Hit FX (cosmetic hit, heal and downed feedback). Switch each tool on or off in the module settings.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Arcane Toolchest",
+      "url": "https://www.patreon.com/c/ArcaneToolchest"
+    }
+  ],
+  "url": "https://www.patreon.com/c/ArcaneToolchest",
+  "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/module.json",
+  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/atc-toolchest-1.0.0.zip",
+  "bugs": "",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE",
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "socket": true,
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "relationships": {
+    "recommends": [
+      {
+        "id": "midi-qol",
+        "type": "module",
+        "reason": "Token Hit FX uses it for attacker lunge, knockback, miss dodge, crit punch and save feedback."
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "atc-essentials",
+        "type": "module",
+        "reason": "Toolchest is the new name of Arcane Toolchest Essentials. Turn Essentials off."
+      }
+    ]
+  }
+}

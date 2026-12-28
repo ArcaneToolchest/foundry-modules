@@ -1,0 +1,66 @@
+{
+  "id": "atc-forge-master-basic",
+  "title": "Forge Master Basic",
+  "description": "Free edition of Forge Master: build D&D5e magic items from blocks \u2014 Base, bonuses, resistances, Attack, Save, Damage, Heal, Cast and Utility Activities, and Charges.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Arcane Toolchest",
+      "url": "https://www.patreon.com/c/ArcaneToolchest"
+    }
+  ],
+  "url": "https://www.patreon.com/c/ArcaneToolchest",
+  "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-forge-master-basic/module.json",
+  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-forge-master-basic/atc-forge-master-basic-1.0.0.zip",
+  "bugs": "",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE",
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.1.0",
+          "verified": "6.1.2"
+        }
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "atc-forge-master",
+        "type": "module",
+        "reason": "Forge Master includes everything in Forge Master Basic. Turn Basic off."
+      }
+    ],
+    "requires": [
+      {
+        "id": "atc-shared",
+        "type": "module",
+        "reason": "Shared Arcane Toolchest damage icons and colours.",
+        "compatibility": {
+          "minimum": "0.2.0"
+        },
+        "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-shared/module.json"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/window.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

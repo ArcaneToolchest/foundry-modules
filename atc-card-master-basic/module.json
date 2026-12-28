@@ -1,0 +1,76 @@
+{
+  "id": "atc-card-master-basic",
+  "title": "Card Master Basic",
+  "description": "Free edition of Card Master: build interactive scene cards with checks, saves, damage, healing, conditions, messages, rewards and handouts, assembled from blocks.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Arcane Toolchest",
+      "url": "https://www.patreon.com/c/ArcaneToolchest"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.1.0",
+          "verified": "6.1.2"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "sequencer",
+        "type": "module"
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "atc-card-master",
+        "type": "module",
+        "reason": "Card Master includes everything in Card Master Basic. Turn Basic off."
+      }
+    ],
+    "requires": [
+      {
+        "id": "atc-shared",
+        "type": "module",
+        "reason": "Shared Arcane Toolchest damage icons and colours.",
+        "compatibility": {
+          "minimum": "0.2.0"
+        },
+        "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-shared/module.json"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/tokens.css",
+    "styles/card-master.css",
+    "styles/components.css",
+    "styles/scene-cards.css"
+  ],
+  "socket": true,
+  "url": "https://www.patreon.com/c/ArcaneToolchest",
+  "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-card-master-basic/module.json",
+  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-card-master-basic/atc-card-master-basic-1.0.0.zip",
+  "bugs": "",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE",
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

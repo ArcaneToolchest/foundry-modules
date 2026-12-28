@@ -1,0 +1,25 @@
+{
+  "id": "atc-shared",
+  "title": "Arcane Toolchest — Shared",
+  "description": "Shared icons and colours for Arcane Toolchest modules. Required by Card Master, Forge Master, Spell Master and Trade Master.",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "Arcane Toolchest",
+      "url": "https://www.patreon.com/c/ArcaneToolchest"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14"
+  },
+  "styles": [
+    "styles/damage.css"
+  ],
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE",
+  "url": "https://www.patreon.com/c/ArcaneToolchest",
+  "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-shared/module.json",
+  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-shared/atc-shared-0.2.0.zip"
+}
