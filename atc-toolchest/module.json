@@ -1,8 +1,8 @@
 {
   "id": "atc-toolchest",
   "title": "Toolchest",
-  "description": "Free mini tools from Arcane Toolchest in one package: Token Hop (tokens hop as they move) and Token Hit FX (cosmetic hit, heal and downed feedback). Switch each tool on or off in the module settings.",
-  "version": "1.0.0",
+  "description": "Free tools from Arcane Toolchest in one package: Spring Boots (tokens hop as they move) and Impact Enhancer (tokens react to damage and healing). Switch each tool on in the module settings. Also holds the icons the other Arcane Toolchest modules use.",
+  "version": "1.1.0",
   "authors": [
     {
       "name": "Arcane Toolchest",
@@ -11,7 +11,7 @@
   ],
   "url": "https://www.patreon.com/c/ArcaneToolchest",
   "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/module.json",
-  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/atc-toolchest-1.0.0.zip",
+  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/atc-toolchest-1.1.0.zip",
   "bugs": "",
   "readme": "README.md",
   "changelog": "CHANGELOG.md",
@@ -36,7 +36,7 @@
       {
         "id": "midi-qol",
         "type": "module",
-        "reason": "Token Hit FX uses it for attacker lunge, knockback, miss dodge, crit punch and save feedback."
+        "reason": "Impact Enhancer uses it for lunges, knockback, dodges, critical hits and saving throws."
       }
     ],
     "conflicts": [
@@ -46,5 +46,8 @@
         "reason": "Toolchest is the new name of Arcane Toolchest Essentials. Turn Essentials off."
       }
     ]
-  }
+  },
+  "styles": [
+    "styles/damage.css"
+  ]
 }
