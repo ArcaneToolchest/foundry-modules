@@ -4,9 +4,9 @@ Free modules for **Foundry VTT v14** and **D&D 5e 6.1+**. More tools for support
 
 | Module | What it does | Manifest URL |
 |---|---|---|
-| **Toolchest** 1.1.0 | Spring Boots: tokens hop as they move. Impact Enhancer: tokens react to damage and healing. Also holds the icons the other modules use | `https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/module.json` |
-| **Card Master Basic** 1.0.1 | Interactive cards for your scenes, built from blocks (needs Toolchest) | `https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-card-master-basic/module.json` |
-| **Forge Master Basic** 1.0.1 | D&D 5e magic items, built from blocks (needs Toolchest) | `https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-forge-master-basic/module.json` |
+| **Toolchest** 1.1.1 | Spring Boots: tokens hop as they move. Impact Enhancer: tokens react to damage and healing. Also holds the icons the other modules use | `https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/module.json` |
+| **Card Master Basic** 1.0.2 | Interactive cards for your scenes, built from blocks (needs Toolchest) | `https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-card-master-basic/module.json` |
+| **Forge Master Basic** 1.0.3 | D&D 5e magic items, built from blocks (needs Toolchest) | `https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-forge-master-basic/module.json` |
 
 ## Install
 1. In Foundry, open **Add-on Modules → Install Module**.

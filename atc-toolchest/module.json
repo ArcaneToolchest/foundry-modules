@@ -2,7 +2,7 @@
   "id": "atc-toolchest",
   "title": "Toolchest",
   "description": "Free tools from Arcane Toolchest in one package: Spring Boots (tokens hop as they move) and Impact Enhancer (tokens react to damage and healing). Switch each tool on in the module settings. Also holds the icons the other Arcane Toolchest modules use.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [
     {
       "name": "Arcane Toolchest",
@@ -11,8 +11,8 @@
   ],
   "url": "https://www.patreon.com/c/ArcaneToolchest",
   "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/module.json",
-  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/atc-toolchest-1.1.0.zip",
-  "bugs": "",
+  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-toolchest/atc-toolchest-1.1.1.zip",
+  "bugs": "https://discord.gg/WE3UGQbN8q",
   "readme": "README.md",
   "changelog": "CHANGELOG.md",
   "license": "LICENSE",

@@ -2,7 +2,7 @@
   "id": "atc-card-master-basic",
   "title": "Card Master Basic",
   "description": "Free edition of Card Master: build interactive scene cards with checks, saves, damage, healing, conditions, messages, rewards and handouts, assembled from blocks.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "authors": [
     {
       "name": "Arcane Toolchest",
@@ -61,8 +61,8 @@
   "socket": true,
   "url": "https://www.patreon.com/c/ArcaneToolchest",
   "manifest": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-card-master-basic/module.json",
-  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-card-master-basic/atc-card-master-basic-1.0.1.zip",
-  "bugs": "",
+  "download": "https://raw.githubusercontent.com/ArcaneToolchest/foundry-modules/main/atc-card-master-basic/atc-card-master-basic-1.0.2.zip",
+  "bugs": "https://discord.gg/WE3UGQbN8q",
   "readme": "README.md",
   "changelog": "CHANGELOG.md",
   "license": "LICENSE",
